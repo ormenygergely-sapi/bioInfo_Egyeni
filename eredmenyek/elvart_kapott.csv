@@ -1,0 +1,6 @@
+elvárt,kapott,teljesül-e,magyarázat
+"konstans w: r, K, N₀ a valódi érték ±10%-án belül (minden futásban)",legnagyobb abszolút hiba a 30 futásban: 5.61%,igen,"a hiba a zajból ered (a PSO a referencia-optimumot találja meg), nem az optimalizálóból"
+"lineárisan csökkenő w: r, K, N₀ a valódi érték ±10%-án belül (minden futásban)",legnagyobb abszolút hiba a 30 futásban: 5.61%,igen,"a hiba a zajból ered (a PSO a referencia-optimumot találja meg), nem az optimalizálóból"
+"χ (Clerc): r, K, N₀ a valódi érték ±10%-án belül (minden futásban)",legnagyobb abszolút hiba a 30 futásban: 5.61%,igen,"a hiba a zajból ered (a PSO a referencia-optimumot találja meg), nem az optimalizálóból"
+a konvergencia sebessége eltér a változatok között (ábra),"konstans w: 1965; lineárisan csökkenő w: 7920; χ (Clerc): 2715 kiértékelés (medián, 1e-6 cél); Friedman p = 9.4e-14; 3/3 pár szignifikáns",igen,"leggyorsabb: konstans w, leglassabb: lineárisan csökkenő w (lásd tanulási görbék, diverzitás)"
+"a PSO jobb, mint a véletlen keresés azonos költségvetéssel","véletlen keresés medián F = 162.37, PSO medián F = 72.0338",igen,a legrosszabb PSO-futás is jobb a legjobb véletlen keresésnél

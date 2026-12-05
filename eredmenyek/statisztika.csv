@@ -1,0 +1,7 @@
+cél,A,B,medián A,medián B,Wilcoxon p,Holm-korrigált p,"szignifikáns (α=0,05)"
+1%,konstans w,lineárisan csökkenő w,780.0,3900.0,1.7300371292901245e-06,5.190111387870373e-06,igen
+1%,konstans w,χ (Clerc),780.0,960.0,0.0011246194707829034,0.0011246194707829034,igen
+1%,lineárisan csökkenő w,χ (Clerc),3900.0,960.0,1.7311263949197288e-06,5.190111387870373e-06,igen
+1e-6,konstans w,lineárisan csökkenő w,1965.0,7920.0,1.726772765612998e-06,5.180318296838994e-06,igen
+1e-6,konstans w,χ (Clerc),1965.0,2715.0,1.7278603148724103e-06,5.180318296838994e-06,igen
+1e-6,lineárisan csökkenő w,χ (Clerc),7920.0,2715.0,1.7300371292901245e-06,5.180318296838994e-06,igen
