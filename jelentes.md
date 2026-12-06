@@ -52,4 +52,4 @@ A kód helyességét 8 automatikus teszt ellenőrzi (tartományon belül maradá
 - Shi, Y., Eberhart, R. (1999): Empirical study of particle swarm optimization. *IEEE CEC*, 1945–1950.
 - Clerc, M., Kennedy, J. (2002): The particle swarm – explosion, stability, and convergence in a multidimensional complex space. *IEEE Trans. Evol. Comput.* 6(1), 58–73.
 - Trelea, I. C. (2003): The particle swarm optimization algorithm: convergence analysis and parameter selection. *Information Processing Letters* 85(6), 317–325.
-- SAPIENTIA EMTE BIGYO Bioinformatika gyakorlótér: a P-H17 Colab-csonkja és a PSO-modul.
+- SAPIENTIA EMTE, Bioinformatika kurzus gyakorlótere: a P-H17 Colab-csonkja és a PSO-modul.

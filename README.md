@@ -1,6 +1,6 @@
 # P-H17 · Inercia-menetrendek (PSO) – egyéni projekt
 
-Örmény Gergely · SAPIENTIA EMTE, BIGYO – Bioinformatika. Egy logisztikus növekedési modell (r, K, N₀) illesztése részecskeraj-optimalizálással, három inercia-menetrend összevetése: **konstans w**, **lineárisan csökkenő w** és **Clerc-féle χ (konstrikció)**.
+Örmény Gergely · SAPIENTIA EMTE, Bioinformatika. Egy logisztikus növekedési modell (r, K, N₀) illesztése részecskeraj-optimalizálással, három inercia-menetrend összevetése: **konstans w**, **lineárisan csökkenő w** és **Clerc-féle χ (konstrikció)**.
 
 ## Tartalom
 | Fájl / mappa | Mi ez? |
